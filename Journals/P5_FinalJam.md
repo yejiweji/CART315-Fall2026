@@ -26,11 +26,46 @@ https://assetstore.unity.com/packages/3d/props/interior/dollhouse-free-modular-l
 Baby Crib:
 https://assetstore.unity.com/packages/3d/props/interior/pandazole-home-interior-low-poly-pack-203033
 
-ideas 
-- pile up garbage by door to rep mom hasnt gone out in forver
 
-- only baby things around the house? food, toys, decor all centered around baby?
+## Journal Update #3:
+I originally considered putting piles of garbage near the front door to suggest that the mother hadn't gone outside in a long time. However, I decided to use everyday items and toys instead. I didn't want the apartment to look like the mother had stopped taking care of her home. I wanted it to feel more like her life has gradually become overrun by the baby. A dog toy is positioned so that it almost completely blocks the pathway to the front door. I left it without a collider, meaning the player can actually walk straight through it. I wanted to show the difference between what is physically stopping the mother from leaving and what she feels is stopping her. The door is accessible, but her responsibilities make it feel like it isn't.
 
-playability: add point on center of screen so player know it can click and ineract.
+I also decorated the apartment for the mother's birthday. I added a banner that is starting to fall and a cake that has been cut but never eaten. I wanted it to look like everything had been prepared for her birthday, but she never got the chance to celebrate. The banner is falling with time, and the cake is still sitting there, almost like she keeps telling herself she'll get around to it eventually. I wanted these details to suggest that she had planned to celebrate but had to put her own day aside when the baby arrived. I also added a birthday note to the corkboard to make it clear that the birthday belongs to the mother, not the baby.
 
+The corkboard has also become a way to leave hints about the timeline of what happened. I added three notes: "Nov 3: 9 months" "Sept 8: Baby checkup" and "Sept 9: My bday!" These details suggest that the mother was expecting the baby around November 3, but ended up giving birth much earlier. I'm considering adding both the time and date when the player interacts with the clock, with the date always being before November 3. I'm imagining that something happened during the September 8 checkup, possibly leading to an early delivery. I haven't fully decided how much of this backstory I want to establish, but I like the idea that the player can piece things together through ordinary objects without interrupting the routine or trance of the loop. It also gives some context to why the mother might have become so focused on the baby. Her plans for herself were interrupted earlier than expected, and she has been putting them aside ever since.
+
+I've also been experimenting with making baby related objects stand out more throughout the apartment. I used blue and orange materials, matching the colours associated with the baby, to make these objects easier to recognize. I wanted this to reflect how the mother's attention is almost entirely directed towards the baby. From her perspective, everything around her seems to lead back to the child. This also gives the player a visual indication of which objects are likely important for completing the baby's needs. However, I don't want every interactable object to follow this colour scheme. The clock, birthday cake, and candle are also interactive, but they don't stand out in the same way. I think of these as adult items because they represent things the mother does for herself rather than for the baby. They are also important to breaking the loop, so I want to keep them visually understated. This way, the player might initially overlook them just as the mother has overlooked her own needs.
+
+I've been considering whether the toys scattered around the apartment should gradually get larger as they get closer to the front door or by the cake. The idea is that the closer the mother gets to leaving and doing something for herself, the more overwhelming her responsibilities feel. The increasing size of the toys could represent how high the stakes feel to her when choosing herself over the baby. However, I'm not sure if this would make the apartment feel too fictional or take away from the realism I've been trying to establish. I'm still deciding how much I want to rely on metaphor and visual symbolism versus keeping the environment grounded in something that could realistically exist. I think there's a balance between the two, but I'm not sure where I want to draw that line yet.
+
+Birthday Banner:
+https://assetstore.unity.com/packages/3d/props/interior/party-pack-196474
+
+Cake:
+https://assetstore.unity.com/packages/3d/props/food/food-pack-free-demo-225294
+
+Toys:
+https://assetstore.unity.com/packages/3d/props/interior/low-poly-wooden-kid-s-toys-162585
+
+
+to do:
+- add point on center of screen so player know it can click and ineract.
+
+- add sfx (baby crying, clock ticking, fix walking sfx, calm music in nursery on entry. quiet around the house (water dripping?))
+
+- get rid of annomaly sound
+
+- add controls so things are clickable
+
+- click the cake to get option to light. triggers baby crying sfx right after so player gets distracted.option to light cake is alayws availible for player if they remember to return.
+
+- click on candles in bedroom to collect fire to light the cake
+
+- click on clock to get time text popup
+
+- add in bottle, diaper, baby back to sleep mechanics
+- what to give baby:
+    1. toy to put to sleep
+    2. blanket things above hamper in living room as diaper
+    3. milk bottle is cup on shelf in kitchen
 
