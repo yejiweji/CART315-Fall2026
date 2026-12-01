@@ -47,6 +47,7 @@ https://assetstore.unity.com/packages/3d/props/food/food-pack-free-demo-225294
 Toys:
 https://assetstore.unity.com/packages/3d/props/interior/low-poly-wooden-kid-s-toys-162585
 
+## Journal Update #4:
 
 to do:
 - add point on center of screen so player know it can click and ineract.
