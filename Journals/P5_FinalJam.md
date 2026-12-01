@@ -48,10 +48,19 @@ Toys:
 https://assetstore.unity.com/packages/3d/props/interior/low-poly-wooden-kid-s-toys-162585
 
 ## Journal Update #4:
+I made a few changes to make the game easier to interact with. I added a small 'crosshair' point in the centre of the screen so the player can tell where they are aiming and which objects they can click on. I also made the clock interactive. When the player clicks on it, a text popup displays the current time. I wanted the clock to become more than just another object in the apartment, so I've been thinking about how it could communicate the feeling of being stuck in the newborn stage.
+
+The time barely moves forward each time the player checks it. The mother goes to bed expecting that maybe it will be morning when she wakes up, or that she will at least have gotten a few hours of sleep. Instead, she finds that only a few minutes have passed. She is still in the same night, going through the same routine of taking care of her baby. The clock gradually creeps towards 5 AM, but never actually reaches it. I chose this time because around 5 or 6 AM, it feels like the night is finally coming to an end and daylight is close. I wanted the player to have that same sense of anticipation. Maybe things will get easier once it is morning. Maybe someone will come by, or the mother will finally have an opportunity to leave the apartment. However, morning never really comes.
+
+I kept the clock's interaction distance at a longer 3 feet so the player can notice and interact with it without having to walk right up to it. I want the player to encounter the clock because it provides more context about what's happening and makes the loop feel more meaningful. For example, the "What time is it?" prompt can appear even when the player is across the nursery, rather than requiring them to approach the clock closely. I don't want an important piece of the game's environmental storytelling to be missed because the player didn't think to walk closer to an ordinary object. Making it easier to notice gives the player more opportunities to check the time and gradually realize that something isn't right.
+
+I also didn't want the clock to work like a normal timer or follow a string sequence of times. Instead, the time changes slightly every time the player clicks on it, regardless of how much time has actually passed. This means that if the player repeatedly clicks the clock, the minutes will move forward more quickly, but the time will still never go past 5 AM. I wanted this to reflect two different experiences of time. The night feels incredibly long because the mother is waiting for something to change, but the individual moments seem to pass quickly because she is constantly occupied with something else. Even when she does something small for herself, it feels like time is slipping away.
+
+I think this also connects to something that makes the newborn stage particularly difficult. Part of what helps parents get through it is knowing that it is temporary. The sleepless nights and constant care won't last forever, and eventually things will change. That expectation gives them something to look forward to. I wanted to play with that sense of hope in the game. The player can see that morning is getting closer, but they never quite reach it. They keep expecting the night to end, just as the mother keeps going through the routine expecting things to eventually get easier. The clock gives the player a reason to anticipate a change, but it never delivers one.
+
+
 
 to do:
-- add point on center of screen so player know it can click and ineract.
-
 - add sfx (baby crying, clock ticking, fix walking sfx, calm music in nursery on entry. quiet around the house (water dripping?))
 
 - get rid of annomaly sound
@@ -61,8 +70,6 @@ to do:
 - click the cake to get option to light. triggers baby crying sfx right after so player gets distracted.option to light cake is alayws availible for player if they remember to return.
 
 - click on candles in bedroom to collect fire to light the cake
-
-- click on clock to get time text popup
 
 - add in bottle, diaper, baby back to sleep mechanics
 - what to give baby:
