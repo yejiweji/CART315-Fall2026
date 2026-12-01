@@ -591,6 +591,25 @@ MonoBehaviour:
   hoverColor: {r: 1, g: 1, b: 1, a: 1}
   normalSize: 8
   hoverSize: 14
+--- !u!4 &115950461 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1592082975737726029, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+  m_PrefabInstance: {fileID: 469504941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &115950462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115950454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfbae4e58836e472ab3ec85aff636a00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHand
+  holdPoint: {fileID: 1044457927}
+  heldItem: {fileID: 0}
 --- !u!1 &128951939 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8736466146151904799, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
@@ -2160,7 +2179,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1592082975737726029, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1044457927}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 937308258615747405, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       insertIndex: -1
@@ -2168,6 +2190,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 937308258615747405, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 115950460}
+    - targetCorrespondingSourceObject: {fileID: 937308258615747405, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 115950462}
   m_SourcePrefab: {fileID: 100100000, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
 --- !u!1 &484268427 stripped
 GameObject:
@@ -3591,6 +3616,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2059099226166188485, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
+--- !u!1 &1044457926
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1044457927}
+  m_Layer: 2
+  m_Name: HoldPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1044457927
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044457926}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.39, y: -0.34, z: 0.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 115950461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1052413255
 GameObject:
   m_ObjectHideFlags: 0
@@ -4172,7 +4228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2084676381695260863, guid: 062ab59a6a161a54c80770bdc62ce85a, type: 3}
       propertyPath: m_Name
-      value: RattleWithRings
+      value: Toy rattle
       objectReference: {fileID: 0}
     - target: {fileID: 3317257511786151378, guid: 062ab59a6a161a54c80770bdc62ce85a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -4193,7 +4249,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2084676381695260863, guid: 062ab59a6a161a54c80770bdc62ce85a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1865779968}
   m_SourcePrefab: {fileID: 100100000, guid: 062ab59a6a161a54c80770bdc62ce85a, type: 3}
 --- !u!1 &1143506108 stripped
 GameObject:
@@ -5466,6 +5525,20 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 7993112268871410715, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
+--- !u!114 &1388204873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388204867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbe9c9ad1da6841c88f7d70bb1eefda8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  promptText: Pick up
+  itemName: diaper
 --- !u!1 &1424106125 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2437074599640379298, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
@@ -6059,6 +6132,10 @@ PrefabInstance:
     - target: {fileID: -3932446418418587491, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.49
+      objectReference: {fileID: 0}
+    - target: {fileID: -3813126662713342161, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
+      propertyPath: m_Name
+      value: Diaper
       objectReference: {fileID: 0}
     - target: {fileID: -3603272272927180296, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
       propertyPath: m_Name
@@ -6882,6 +6959,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -3813126662713342161, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1388204871}
+    - targetCorrespondingSourceObject: {fileID: -3813126662713342161, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1388204873}
     - targetCorrespondingSourceObject: {fileID: 3567020891902309857, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}
       insertIndex: -1
       addedObject: {fileID: 368712330}
@@ -8033,6 +8113,25 @@ Transform:
   - {fileID: 568932954}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1865779965 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2084676381695260863, guid: 062ab59a6a161a54c80770bdc62ce85a, type: 3}
+  m_PrefabInstance: {fileID: 1137191934}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1865779968
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865779965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbe9c9ad1da6841c88f7d70bb1eefda8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  promptText: Pick up
+  itemName: toy
 --- !u!1 &1883611771 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3304844930839932793, guid: b48fb5e4f434eee09f1d5a0e8a98c117, type: 3}

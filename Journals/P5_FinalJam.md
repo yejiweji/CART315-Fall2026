@@ -48,7 +48,7 @@ Toys:
 https://assetstore.unity.com/packages/3d/props/interior/low-poly-wooden-kid-s-toys-162585
 
 ## Journal Update #4:
-I made a few changes to make the game easier to interact with. I added a small 'crosshair' point in the centre of the screen so the player can tell where they are aiming and which objects they can click on. I also made the clock interactive. When the player clicks on it, a text popup displays the current time. I wanted the clock to become more than just another object in the apartment, so I've been thinking about how it could communicate the feeling of being stuck in the newborn stage.
+I made a few changes to make the game easier to interact with. I added a small 'crosshair' dot in the centre of the screen so the player can tell where they are aiming and which objects they can click on. I also made the clock interactive. When the player clicks on it, a text popup displays the current time. I wanted the clock to become more than just another object in the apartment, so I've been thinking about how it could communicate the feeling of being stuck in the newborn stage.
 
 The time barely moves forward each time the player checks it. The mother goes to bed expecting that maybe it will be morning when she wakes up, or that she will at least have gotten a few hours of sleep. Instead, she finds that only a few minutes have passed. She is still in the same night, going through the same routine of taking care of her baby. The clock gradually creeps towards 5 AM, but never actually reaches it. I chose this time because around 5 or 6 AM, it feels like the night is finally coming to an end and daylight is close. I wanted the player to have that same sense of anticipation. Maybe things will get easier once it is morning. Maybe someone will come by, or the mother will finally have an opportunity to leave the apartment. However, morning never really comes.
 
@@ -59,17 +59,30 @@ I also didn't want the clock to work like a normal timer or follow a string sequ
 I think this also connects to something that makes the newborn stage particularly difficult. Part of what helps parents get through it is knowing that it is temporary. The sleepless nights and constant care won't last forever, and eventually things will change. That expectation gives them something to look forward to. I wanted to play with that sense of hope in the game. The player can see that morning is getting closer, but they never quite reach it. They keep expecting the night to end, just as the mother keeps going through the routine expecting things to eventually get easier. The clock gives the player a reason to anticipate a change, but it never delivers one.
 
 
+## Journal Update #5:
+- add sfx (baby crying, clock ticking, fix walking sfx, calm music in nursery on entry. quiet around the house (water dripping, window outside nighttime sounds)) all sounds besides baby crying is a loop. its a subtle detail to further push the "stuck in a loop" theme. exceot the baby crying, thats the only sound thta isnt a loop bc the baby is its own being. i wanted the baby to be a subtle wy for the mom to ground herself in something that doesnt feel like a loop but everything around her baby and herself feels like a loop and neverending. she loves her child so it doesnt deel like a loop but everything else is.
+
+- for the nursery music box sfx, i chose Erik Satie — Gymnopédie No. 1 bc that song is comforting yet feels lonely. its a lullaby song that doesnt feel out of place to play for a baby. i was considering 
+Gnossienne No. 1  as this song has a more clear loop within the notes itself playing four notes on a loop throughout the song however i chose against well known clasical songs or music box songs that give off creepy. 
+Gnossienne No. 1 has been overused in creepy or tension building moments in media so i wanted the song to feel fitting for a baby yet reflected the lonelyness and isolation that the mom might be going through. i felt this song was also fitting for the theme "stuck in a loop" as this song in itself is built off of a loop alteranting between two notes.
+
+- added in controls so items like toys, diaper, bottle are clickable and can pick up and drop it and put it back as well. i plan to build on these controls so that these items have to be gicen to the baby to soothe when the baby cries.
+
+clock sfx:
+https://www.youtube.com/watch?v=XT0FLZymGE8
+
+Music box sfx:
+https://www.youtube.com/watch?v=ynr7g9_lTVM&list=RDynr7g9_lTVM&start_radio=1
 
 to do:
-- add sfx (baby crying, clock ticking, fix walking sfx, calm music in nursery on entry. quiet around the house (water dripping?))
 
 - get rid of annomaly sound
 
-- add controls so things are clickable
+- add sleeping feature. prompt to go to bed when near the bed and click bed to sleep. screen goes black. player wakes up and game resumes. time has barely passed 
 
-- click the cake to get option to light. triggers baby crying sfx right after so player gets distracted.option to light cake is alayws availible for player if they remember to return.
+- click the cake to get prompt to light. triggers baby crying sfx right after so player gets distracted.option to light cake is alayws availible for player if they remember to return to click the cake.
 
-- click on candles in bedroom to collect fire to light the cake
+- click on candles in bedroom to collect to light the cake.
 
 - add in bottle, diaper, baby back to sleep mechanics
 - what to give baby:
