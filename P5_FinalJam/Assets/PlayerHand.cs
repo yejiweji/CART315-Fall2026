@@ -50,4 +50,13 @@ public class PlayerHand : MonoBehaviour
         heldItem.ReturnHome();
         heldItem = null;
     }
+    // hands off held item to another script (to the baby), empties hand without returning it to its original location
+    public ItemPickup TakeHeldItem()
+    {
+        // remembers item held before emptying hand
+        ItemPickup item = heldItem;
+        // hand is now empty
+        heldItem = null;
+        return item;
+    }
 }

@@ -82,4 +82,19 @@ public class ItemPickup : Interactable
         foreach (Collider c in colliders) c.enabled = true;
         if (body != null) body.isKinematic = bodyWasKinematic;
     }
+    // called by baby to take item, disables item so it can't be picked up again
+    public void Consume()
+    {
+        // turns entire object off so it can't be picked up again, but keeps it in the scene so it can be reset later
+        gameObject.SetActive(false);
+    }
+
+    // called each start of cycle to reset item to original location and make it pickable again
+    public void ResetItem()
+    {
+        // turn entire object on again
+        gameObject.SetActive(true);
+        // return item to original location and position
+        ReturnHome();
+    }
 }

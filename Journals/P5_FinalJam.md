@@ -91,21 +91,29 @@ https://www.youtube.com/watch?v=Am7YlqM6WCc
 Sink water drip:
 https://www.youtube.com/watch?v=Hssw2G7rmrY&pp=ygUYZHJpcCBmYXVjZXQgc291bmQgZWZmZWN0
 
+
+## Journal Update #6:
+I added a sleeping feature that allows the player to click on the bed when nearby. The screen goes black, and the player wakes up to the baby crying. However, barely any time has passed on the clock. I wanted to give players the option to sleep, creating the expectation that morning might come, only for them to realize they are still stuck in the same night. This reinforces how slowly time moves in the game and reflects how often parents of newborns are woken up throughout the night, leaving them with little sleep or time for themselves.
+
+I also added a baby crying sound effect that plays at the start of the game and every time the player wakes up. To stop the crying, the player must find and give the baby the correct specific items:
+
+1. Bottle: A cup on the kitchen shelf.
+2. Diaper: A blanket-like item above the hamper in the living room.
+3. Rattle Toy: A toy used to put the baby back to sleep.
+
+The baby's needs become progressively more demanding across three cycles. The first time, the baby only needs a bottle. The second time, the player must give the baby a bottle followed by a diaper. The third time, the player must provide a bottle, diaper, and toy in that order. After the third cycle, the baby continues requiring all three items to stop crying. I designed this progression so the player wouldn't immediately get used to delivering all three items. I think the fun comes from the initial panic of trying to figure out what the baby wants and searching the apartment for the right items. At first, the player doesn't know what they're doing and has to figure things out through trial and error. By the third cycle, they begin recognizing the baby's needs and delivering the items almost automatically. I wanted this to reflect the learning curve of parenthood and the beginning of the routine parents fall into. Parents don't necessarily know what their newborn needs at first, but gradually learn to recognize patterns and respond without having to think about every action. Eventually, caregiving becomes automatic, reinforcing the looping theme of the game.
+
+I deliberately avoided giving the player explicit instructions about what the baby needs. I wanted players to figure things out themselves, run around the apartment, and gradually become absorbed in the routine of caring for the baby.
+
+I also changed the game's title to 'Be a Loving Mother'. This is a nod to how often parental love is associated with self sacrifice. I also wanted to establish that the purpose of the game is to care for the baby, rather than find a way to escape the apartment or end the loop early. I want players to naturally fall into the routine of caregiving instead of treating the baby's crying as an obstacle to the actual game.
+
 to do:
 
 - get rid of annomaly sound
 
-- edit game title prompt thing top corner
+- click the cake to get text prompt to light. triggers baby crying sfx right after click so player gets distracted.option to light cake is alayws availible for player if they remember to return to click the cake. player has to collect candles from bedroom and click on cake to "light". this triggers a ding dong sfx at the door.
 
-- add sleeping feature. prompt to go to bed when near the bed and click bed to sleep. screen goes black. player wakes up and game resumes. time has barely passed 
+- locked door. click on front door to open but it plays sfx as if locked and also sets off baby crying sfx. 
 
-- click the cake to get prompt to light. triggers baby crying sfx right after so player gets distracted.option to light cake is alayws availible for player if they remember to return to click the cake.
-
-- click on candles in bedroom to collect to light the cake.
-
-- add in bottle, diaper, baby back to sleep mechanics
-- what to give baby:
-    1. toy to put to sleep
-    2. blanket things above hamper in living room as diaper
-    3. milk bottle is cup on shelf in kitchen
-
+## Tooling Disclosure:
+ClaudeAI was consulted and assited with my understanding and with implentation all throughout the scripts of this project. However, all comments were written by me and most code was altered by me unless stated under scripts where I felt AI assited too much to claim as my own. 
