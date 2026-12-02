@@ -60,13 +60,21 @@ I think this also connects to something that makes the newborn stage particularl
 
 
 ## Journal Update #5:
-- add sfx (baby crying, clock ticking, fix walking sfx, calm music in nursery on entry. quiet around the house (water dripping, window outside nighttime sounds)) all sounds besides baby crying is a loop. its a subtle detail to further push the "stuck in a loop" theme. exceot the baby crying, thats the only sound thta isnt a loop bc the baby is its own being. i wanted the baby to be a subtle wy for the mom to ground herself in something that doesnt feel like a loop but everything around her baby and herself feels like a loop and neverending. she loves her child so it doesnt deel like a loop but everything else is.
+I added several sound effects (baby crying, clock ticking, footsteps, water dripping, nighttime sounds coming from outside the windows, music to the nursery). Almost every sound loops continuously. The only exception is the baby's crying. I wanted this distinction because the baby is its own being, separate from the mother's routine. She loves her child, so I didn't want the baby itself to feel like another repetitive part of her life. Instead, the baby is something she can ground herself in while everything around her feels repetitive and never ending.
 
-- for the nursery music box sfx, i chose Erik Satie — Gymnopédie No. 1 bc that song is comforting yet feels lonely. its a lullaby song that doesnt feel out of place to play for a baby. i was considering 
-Gnossienne No. 1  as this song has a more clear loop within the notes itself playing four notes on a loop throughout the song however i chose against well known clasical songs or music box songs that give off creepy. 
-Gnossienne No. 1 has been overused in creepy or tension building moments in media so i wanted the song to feel fitting for a baby yet reflected the lonelyness and isolation that the mom might be going through. i felt this song was also fitting for the theme "stuck in a loop" as this song in itself is built off of a loop alteranting between two notes.
+For the nighttime sounds outside, I layered two audio tracks. One is a natural nighttime ambience with crickets, while the other is an owl hooting repeatedly. I initially considered using only the owl, but it made the environment feel too artificial. I don't want the player to feel like the entire world is stuck in a loop. I want it to feel more like the mother's own world has become repetitive because so much of her life revolves around caring for someone else. The crickets keep the environment grounded, while the repeated owl calls introduce the looping element.
 
-- added in controls so items like toys, diaper, bottle are clickable and can pick up and drop it and put it back as well. i plan to build on these controls so that these items have to be gicen to the baby to soothe when the baby cries.
+I chose an owl partly because its call sounds like someone asking "who?" I thought this could connect to the game's themes in a few ways. For the mother, it could represent the constant questions running through her mind about who needs her next and who she should take care of. For the player, it raises the question of who the mother is doing all of this for, who is benefiting, and who she should be prioritizing. The answer should eventually be herself. The owl and nighttime sounds don't play outside the nursery window. I wanted them to represent the mother's thoughts when she is away from the baby, particularly when she has moments where she could choose to do something for herself. They can be heard from the kitchen, couch, and bedroom, which are all spaces where she has the opportunity to step away from her routine.
+
+For the nursery, I chose Erik Satie's Gymnopédie No. 1 as the music box sound effect. I wanted something comforting but lonely that would still feel appropriate to play for a baby. I considered Gnossienne No. 1 because its repeating notes would connect more directly to the loop, but I felt it was too recognizable from its use in creepy or unsettling scenes in other media. Gymnopédie No. 1 felt more fitting because it has a comforting quality while still carrying a sense of loneliness. Its alternating notes also connect to the repetitive nature of the game. I pitched the song down slightly to make it feel less comfortable and to reflect how drawn out the mother's routine has become. The music carries outside the nursery and into the hallway because I wanted it to feel like the baby is always on the mother's mind, even when she isn't in the room. It follows her and reminds her that she is always needed.
+
+The clock has a similar sound design. I sped up the ticking slightly to contrast with how slowly the night progresses. As I mentioned in my previous entry, individual moments seem to pass quickly even though the hours feel incredibly long. The ticking also carries into the hallway so the player can hear it before reaching the clock. I want the sound to draw their attention towards it and encourage them to interact with it, since checking the time reveals more about the loop.
+
+The water dripping sound in the kitchen is another looping element. I wanted it to contribute to the feeling of being alone in a quiet house. It also draws attention towards the sink, where I placed the birthday cake nearby. Since the kitchen is quite dark, I thought the dripping would give the player a reason to look around that area and notice the cake.
+
+I changed some of the lighting in the apartment to bring more attention to the corkboard. I wanted the player to notice the notes about the mother's birthday and the baby's timeline without making the room too bright. I still wanted to keep the dim and lonely feeling of the apartment, so I directed the lighting towards the corkboard without changing the overall atmosphere.
+
+I also added controls that allow the player to pick up, drop, and put back objects like toys, diapers, and bottles. These are basic interactions for now, but I plan to build on them so the player has to give these items to the baby when it cries. I want the player to learn the routine through doing it rather than being given instructions. This will make the repetitive nature of caring for the baby something the player experiences directly.
 
 clock sfx:
 https://www.youtube.com/watch?v=XT0FLZymGE8
@@ -74,9 +82,20 @@ https://www.youtube.com/watch?v=XT0FLZymGE8
 Music box sfx:
 https://www.youtube.com/watch?v=ynr7g9_lTVM&list=RDynr7g9_lTVM&start_radio=1
 
+Owl sfx:
+https://www.youtube.com/watch?v=tiWGHDihUYc
+
+Window ambience sfx:
+https://www.youtube.com/watch?v=Am7YlqM6WCc
+
+Sink water drip:
+https://www.youtube.com/watch?v=Hssw2G7rmrY&pp=ygUYZHJpcCBmYXVjZXQgc291bmQgZWZmZWN0
+
 to do:
 
 - get rid of annomaly sound
+
+- edit game title prompt thing top corner
 
 - add sleeping feature. prompt to go to bed when near the bed and click bed to sleep. screen goes black. player wakes up and game resumes. time has barely passed 
 
