@@ -76,7 +76,7 @@ I changed some of the lighting in the apartment to bring more attention to the c
 
 I also added controls that allow the player to pick up, drop, and put back objects like toys, diapers, and bottles. These are basic interactions for now, but I plan to build on them so the player has to give these items to the baby when it cries. I want the player to learn the routine through doing it rather than being given instructions. This will make the repetitive nature of caring for the baby something the player experiences directly.
 
-clock sfx:
+Clock sfx:
 https://www.youtube.com/watch?v=XT0FLZymGE8
 
 Music box sfx:
@@ -95,7 +95,7 @@ https://www.youtube.com/watch?v=Hssw2G7rmrY&pp=ygUYZHJpcCBmYXVjZXQgc291bmQgZWZmZ
 ## Journal Update #6:
 I added a sleeping feature that allows the player to click on the bed when nearby. The screen goes black, and the player wakes up to the baby crying. However, barely any time has passed on the clock. I wanted to give players the option to sleep, creating the expectation that morning might come, only for them to realize they are still stuck in the same night. This reinforces how slowly time moves in the game and reflects how often parents of newborns are woken up throughout the night, leaving them with little sleep or time for themselves.
 
-I also added a baby crying sound effect that plays at the start of the game and every time the player wakes up. To stop the crying, the player must find and give the baby the correct specific items:
+I also added a baby crying sound effect that plays at the start of the game and every time the player wakes up. To stop the crying, the player must find and give the baby the correct specific items.
 
 1. Bottle: A cup on the kitchen shelf.
 2. Diaper: A blanket-like item above the hamper in the living room.
@@ -107,13 +107,25 @@ I deliberately avoided giving the player explicit instructions about what the ba
 
 I also changed the game's title to 'Be a Loving Mother'. This is a nod to how often parental love is associated with self sacrifice. I also wanted to establish that the purpose of the game is to care for the baby, rather than find a way to escape the apartment or end the loop early. I want players to naturally fall into the routine of caregiving instead of treating the baby's crying as an obstacle to the actual game.
 
-to do:
+## Journal Update #7:
+I added an interaction with the birthday cake. When the player clicks on it, a text prompt appears to light the cake. However, the baby starts crying immediately after, distracting the player. To light the cake, the player must collect candles from the bedroom and return to it. The option to light the cake remains available throughout the game, even after the player is distracted. Once the cake is lit, the baby crying stops and a doorbell sound effect plays. I wanted lighting the birthday cake to represent the mother finally doing something for herself. Throughout the game, she is constantly responding to the baby's needs, leaving little time for her own. Even celebrating her birthday becomes difficult because the baby demands her attention.
 
-- get rid of annomaly sound
+I also added an interaction with the front door. When the player clicks on it, a locked door sound effect plays, followed by the baby crying. Both the cake and the front door represent things the mother might want to do for herself, but interacting with either triggers the baby's crying. I wanted to show how she feels like she is always on call and cannot step away from caregiving. Although the player can ignore the crying and continue with the cake, I imagine many will feel compelled to take care of the baby first, even just to stop the noise. This creates a conflict between doing something for herself and responding to the baby's needs.
 
-- click the cake to get text prompt to light. triggers baby crying sfx right after click so player gets distracted.option to light cake is alayws availible for player if they remember to return to click the cake. player has to collect candles from bedroom and click on cake to "light". this triggers a ding dong sfx at the door.
+I didn't get to implement the ending, but I planned for the loop to break when the mother lights her birthday cake. The baby would disappear, the crying would stop, and a knock at the front door would signal the end of the loop. The player could explore the apartment, notice the empty crib, and eventually open the door to find their child, now grown up. The child would ask, "Hi Mom, what do you want to do?" before the game fades to black. I wanted the ending to communicate three things.
 
-- locked door. click on front door to open but it plays sfx as if locked and also sets off baby crying sfx. 
+1. The mother putting herself first breaks the cycle and allows others to take care of her too.
+2. It shows that making time for herself does not make her a bad mother. Her child has grown up happy, and prioritizing herself did not come at the expense of her family.  
+3. I wanted to show how children can learn to associate love with self sacrifice when they grow up watching a parent constantly put everyone else first. The grown child asking what their mother wants, rather than suggesting something they have planned or making a shared decision, suggests that they have learned to prioritize her needs over their own. In trying to show love to their mother, they may be repeating the same behaviour she modelled for them. I wanted to show how these patterns can carry across generations to help not antagonize the mother.
+
+Another idea I considered adding was an interactable phone.  I got the idea because I noticed how "stuck in a loop" I am when I start scrolling on my phone. The mother could scroll through TikTok, but her feed would be filled with videos about how to be a good mother, newborn care, and fear based parenting advice. Some videos could even suggest that premature births are the mother's fault, despite this not being true. I wanted to explore how social media can reinforce parental guilt and make mothers feel responsible for everything that could go wrong. This could help explain why the mother feels the need to constantly sacrifice her own needs for her child.
+
+Door knock sfx:
+https://www.youtube.com/watch?v=jT8IBzGNKOU
+
+Door locked sfx:
+https://www.youtube.com/watch?v=I7w4J3v6POk
+
 
 ## Tooling Disclosure:
 ClaudeAI was consulted and assited with my understanding and with implentation all throughout the scripts of this project. However, all comments were written by me and most code was altered by me unless stated under scripts where I felt AI assited too much to claim as my own. 

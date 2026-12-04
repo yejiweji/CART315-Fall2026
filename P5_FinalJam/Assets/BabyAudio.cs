@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// controls the baby crying sound, needs an Audio Source on the same object
+// controls the baby crying sound needs an Audio Source on the same object
 [RequireComponent(typeof(AudioSource))]
 public class BabyAudio : MonoBehaviour
 {
